@@ -1,0 +1,8 @@
+/* External CSS Example */
+.externalStyle {
+  color: white;
+  background-color: teal;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+}

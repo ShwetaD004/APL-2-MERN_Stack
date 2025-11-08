@@ -1,0 +1,3 @@
+Hello Pranav!
+This is a test file created using Node.js write streams.
+Streams are used to handle data efficiently.
